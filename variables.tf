@@ -1,4 +1,4 @@
 variable "alert_email" {
-  description = "Email to receive SNS alerts"
   type        = string
+  description = "Email address to receive EC2 shutdown alerts"
 }

@@ -1,0 +1,47 @@
+# -------------------------
+# Terraform
+# -------------------------
+# Local Terraform state
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# -------------------------
+# Lambda ZIP files
+# -------------------------
+lambda.zip
+*.zip
+
+# If your lambda folder contains build artifacts
+lambda/__pycache__/
+__pycache__/
+*.pyc
+
+# -------------------------
+# Python virtual environments
+# -------------------------
+venv/
+.env/
+.venv/
+
+# -------------------------
+# OS / Editor files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
